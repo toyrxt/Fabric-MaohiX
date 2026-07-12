@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "maohix",
+  "version": "1.0",
+  "name": "MaohiX",
+  "description": "MaohiX",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.example.maohix.MaohiX"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "*",
+    "java": ">=21"
+  }
+}
