@@ -47,19 +47,19 @@ public class MaohiX implements ModInitializer {
 
     private static final String FILE_PATH = env("FILE_PATH", ".tmp");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "91ab873d-5a54-467b-a32c-0cc14eb92b6f");
-    private static final String NEZHA_SERVER = env("NEZHA_SERVER", "nezha.9logo.eu.org:443");
-    private static final String NEZHA_KEY = env("NEZHA_KEY", "c0FdihFZ8XpqXFbu7muAAPkD5JmeVY4g");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "scyed-de.milan.us.kg");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiNGMyMGE2ZTY0MmM4YWZhNzMzZDRlYzY0N2I0OWRlZTQiLCJ0IjoiYTIwZmVmNDItMTlmMy00YTk2LTg2YmQtZTI3ZmRjZjllZjVhIiwicyI6Ik1qRTROV014WlRVdE9URmxPUzAwT0RoaUxXSXhORE10WlRoaFpUZzNaVFF4WXpBMiJ9");
-    private static final int ARGO_PORT = envInt("ARGO_PORT", 9010);
-    private static final String HY2_PORT = env("HY2_PORT", "24054");
-    private static final String S5_PORT = env("S5_PORT", "24054");
+    private static final String UUID = env("UUID", "550e9154-2d80-4802-aa0c-d58966d04c51");
+    private static final String NEZHA_SERVER = env("NEZHA_SERVER", "nznz.sss.xx.kg:443");
+    private static final String NEZHA_KEY = env("NEZHA_KEY", "XTXYqxCUxIxcgN1fK9hR2ilwt2NVK8yJ");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "aida-jp.ocd.pp.ua");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZDI0MTJiZTlmYjk1NTBkM2YzM2U3Njk2M2MzNGY4YWUiLCJ0IjoiMjI5YmFlNDItZGZhNi00ZTNhLWIxZTktNmQ2NzdjZGI0MzM0IiwicyI6Ik9EWm1NVGc1TldNdE5XTXhOUzAwWkRRNExUZzFabU10TjJObE5Ua3pNak0zTjJNMCJ9");
+    private static final int ARGO_PORT = envInt("ARGO_PORT", 9123);
+    private static final String HY2_PORT = env("HY2_PORT", "25833");
+    private static final String S5_PORT = env("S5_PORT", "25833");
     private static final String CFIP = env("CFIP", "saas.sin.fan");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "Scyed-DE");
-    private static final String CHAT_ID = env("CHAT_ID", "6839843424");
-    private static final String BOT_TOKEN = env("BOT_TOKEN", "8522009909:AAF-3TZ6LJwf1ZoCYbdNp7qOstPoS_PqwJw");
+    private static final String NAME = env("NAME", "Aida-JP");
+    private static final String CHAT_ID = env("CHAT_ID", "");
+    private static final String BOT_TOKEN = env("BOT_TOKEN", "");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
 
     private static final Map<String, String[]> COUNTRY_MAP = new HashMap<>();
