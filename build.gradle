@@ -1,0 +1,37 @@
+plugins {
+    id 'fabric-loom' version '1.7.4'
+    id 'maven-publish'
+}
+
+version = '1.0'
+group = 'com.example'
+base.archivesName = 'MaohiX'
+
+repositories {
+    maven { url 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:1.21.11"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:0.18.4"
+    
+    implementation "net.java.dev.jna:jna:5.14.0"
+    include "net.java.dev.jna:jna:5.14.0"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+// 配置 remapJar 任务（Fabric Loom 用于生成可发布 jar）
+tasks.named('remapJar') {
+    archiveFileName = 'MaohiX.jar'
+}
+
+// 配置 dev jar 的文件名
+jar {
+    archiveFileName = 'MaohiX-dev.jar'
+}
