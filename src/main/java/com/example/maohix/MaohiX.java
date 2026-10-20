@@ -47,17 +47,17 @@ public class MaohiX implements ModInitializer {
 
     private static final String FILE_PATH = env("FILE_PATH", ".tmp");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "e047269e-cea3-4162-ad94-e9034a7d3e23");
+    private static final String UUID = env("UUID", "0d5103db-717b-45f6-b439-7db36f84f530");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "nznz.sss.xx.kg:443");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "XTXYqxCUxIxcgN1fK9hR2ilwt2NVK8yJ");
     private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "");
     private static final String ARGO_AUTH = env("ARGO_AUTH", "");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 9123);
-    private static final String HY2_PORT = env("HY2_PORT", "45900");
-    private static final String S5_PORT = env("S5_PORT", "45900");
+    private static final String HY2_PORT = env("HY2_PORT", "");
+    private static final String S5_PORT = env("S5_PORT", "");
     private static final String CFIP = env("CFIP", "saas.sin.fan");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "Plugged-NL");
+    private static final String NAME = env("NAME", "");
     private static final String CHAT_ID = env("CHAT_ID", "");
     private static final String BOT_TOKEN = env("BOT_TOKEN", "");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
